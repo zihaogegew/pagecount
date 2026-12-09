@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "PageCount 网页字数小助手",
+  "version": "1.0.0",
+  "description": "点一下，立刻知道当前网页有多少字、要读多久，还能一键复制纯文本。",
+  "permissions": ["activeTab", "scripting"],
+  "action": {
+    "default_title": "PageCount 网页字数小助手",
+    "default_popup": "popup.html"
+  },
+  "icons": {
+    "128": "icon128.png"
+  }
+}

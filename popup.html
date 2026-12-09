@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<style>
+body { width: 260px; font-family: sans-serif; margin: 12px; color: #1c2b33; }
+h1 { font-size: 15px; margin: 0 0 10px 0; }
+.row { display: flex; justify-content: space-between; margin: 6px 0; font-size: 13px; }
+.num { font-weight: bold; }
+button { width: 100%; margin-top: 10px; padding: 8px; font-size: 13px; background: #0e7c7b; color: #fff; border: none; border-radius: 6px; cursor: pointer; }
+#msg { font-size: 12px; color: #0e7c7b; min-height: 16px; margin-top: 6px; }
+</style>
+</head>
+<body>
+<h1>本页字数</h1>
+<div class="row"><span>总字数</span><span class="num" id="words">-</span></div>
+<div class="row"><span>字符数（不含空格）</span><span class="num" id="chars">-</span></div>
+<div class="row"><span>段落数</span><span class="num" id="paras">-</span></div>
+<div class="row"><span>预计阅读</span><span class="num" id="minutes">-</span></div>
+<button id="copyBtn">复制本页纯文本</button>
+<div id="msg"></div>
+<script src="popup.js"></script>
+</body>
+</html>
